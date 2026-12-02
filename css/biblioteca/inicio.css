@@ -1,0 +1,283 @@
+/* ===== Paleta e base ===== */
+:root {
+  --madeira: #5b3a24;
+  --madeira-escura: #3a2214;
+  --couro: #7a2e22;
+  --couro-claro: #9b4331;
+  --ouro: #c49a3c;
+  --ouro-claro: #e6c877;
+  --pergaminho: #f3e5c3;
+  --pergaminho-escuro: #e4d0a3;
+  --creme: #fbf3dd;
+  --tinta: #2e1d12;
+  --tinta-suave: #6a4a33;
+  --serifa: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--serifa);
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--tinta);
+  padding: 10px;
+  background-color: #6b4429;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.07) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.03) 0 1px, transparent 1px 5px);
+}
+
+.pagina {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--pergaminho);
+  border: 3px double var(--ouro);
+  outline: 4px solid var(--madeira-escura);
+  box-shadow: 0 6px 18px rgba(0,0,0,.55);
+}
+
+/* ===== Cabeçalho ===== */
+.cabecalho {
+  text-align: center;
+  padding: 10px 10px 8px;
+  color: var(--creme);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.12), rgba(0,0,0,.25)),
+    var(--madeira);
+  border-bottom: 3px double var(--ouro);
+}
+.cabecalho h1 {
+  font-size: 2.3rem;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  color: var(--ouro-claro);
+  text-shadow: 1px 1px 0 var(--madeira-escura), 2px 2px 3px rgba(0,0,0,.6);
+}
+.cabecalho h1 span { color: var(--creme); }
+.cabecalho p {
+  font-style: italic;
+  font-size: .9rem;
+  color: var(--pergaminho-escuro);
+  margin-top: 2px;
+}
+.ornamento { color: var(--ouro); letter-spacing: 6px; font-size: .85rem; }
+
+/* ===== Navegação ===== */
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 6px;
+  background: linear-gradient(180deg, var(--couro-claro), var(--couro));
+  border-bottom: 2px solid var(--madeira-escura);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.25);
+}
+.menu li {
+  padding: 4px 16px;
+  font-size: .9rem;
+  font-weight: bold;
+  letter-spacing: .5px;
+  color: var(--creme);
+  background: linear-gradient(180deg, #8a3a2a, #5f2118);
+  border: 1px solid var(--ouro);
+  border-radius: 3px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 2px 2px rgba(0,0,0,.45);
+  text-shadow: 1px 1px 1px rgba(0,0,0,.6);
+}
+.menu li.ativo {
+  color: var(--madeira-escura);
+  background: linear-gradient(180deg, var(--ouro-claro), var(--ouro));
+  text-shadow: 0 1px 0 rgba(255,255,255,.4);
+}
+
+/* ===== Layout ===== */
+.conteudo {
+  display: grid;
+  grid-template-columns: 1fr 250px;
+  gap: 10px;
+  padding: 10px;
+}
+.principal, .lateral { display: flex; flex-direction: column; gap: 10px; }
+
+.caixa {
+  background: var(--creme);
+  border: 1px solid var(--tinta-suave);
+  box-shadow: inset 0 0 0 3px var(--creme), inset 0 0 0 4px var(--pergaminho-escuro), 2px 2px 4px rgba(60,34,20,.35);
+}
+.caixa h2 {
+  font-size: 1rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  color: var(--creme);
+  background: linear-gradient(180deg, var(--madeira), var(--madeira-escura));
+  border-bottom: 2px solid var(--ouro);
+  text-shadow: 1px 1px 1px #000;
+}
+.caixa .corpo { padding: 8px 10px; }
+
+/* ===== Boas-vindas ===== */
+.boasvindas .corpo p + p { margin-top: 5px; }
+.boasvindas .destaque {
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--couro);
+}
+.numeros {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+.numeros div {
+  flex: 1;
+  text-align: center;
+  padding: 3px 2px;
+  background: var(--pergaminho);
+  border: 1px solid var(--ouro);
+  border-radius: 2px;
+  box-shadow: inset 0 1px 3px rgba(60,34,20,.25);
+}
+.numeros strong { display: block; font-size: 1.2rem; color: var(--couro); }
+.numeros small { font-size: .72rem; text-transform: uppercase; letter-spacing: .5px; color: var(--tinta-suave); }
+
+/* ===== Livros ===== */
+.estante {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.livro { text-align: center; font-size: .78rem; line-height: 1.25; }
+.capa {
+  height: 120px;
+  margin-bottom: 4px;
+  padding: 8px 6px 6px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--creme);
+  border: 1px solid rgba(0,0,0,.6);
+  border-radius: 2px 5px 5px 2px;
+  box-shadow:
+    inset 7px 0 0 rgba(0,0,0,.28),
+    inset 8px 0 0 rgba(255,255,255,.12),
+    inset 0 0 0 4px rgba(0,0,0,0),
+    3px 3px 5px rgba(0,0,0,.45);
+  text-shadow: 1px 1px 1px rgba(0,0,0,.7);
+}
+.capa b { font-size: .86rem; line-height: 1.15; }
+.capa i { font-size: .62rem; letter-spacing: 1px; text-transform: uppercase; color: var(--ouro-claro); }
+.capa::before {
+  content: "";
+  display: block;
+  height: 8px;
+  border-top: 1px solid var(--ouro);
+  border-bottom: 1px solid var(--ouro);
+}
+.c1 { background: linear-gradient(135deg, #8a2f24, #571710); }
+.c2 { background: linear-gradient(135deg, #3f5a3a, #22361f); }
+.c3 { background: linear-gradient(135deg, #2f4a63, #172c3e); }
+.c4 { background: linear-gradient(135deg, #8a6a24, #5a4012); }
+.c5 { background: linear-gradient(135deg, #5a3a63, #34203c); }
+.c6 { background: linear-gradient(135deg, #7a4a2a, #4a2812); }
+.c7 { background: linear-gradient(135deg, #2f5a5a, #163434); }
+.c8 { background: linear-gradient(135deg, #6a2f4a, #3e1429); }
+.livro .autor { color: var(--tinta-suave); font-style: italic; }
+.etiqueta {
+  display: inline-block;
+  margin-top: 2px;
+  padding: 0 6px;
+  font-size: .66rem;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: var(--creme);
+  background: #4a6a3a;
+  border: 1px solid #2c4222;
+  border-radius: 8px;
+}
+.etiqueta.emprestado { background: #9a6a22; border-color: #6a4510; }
+
+/* ===== Como funciona ===== */
+.passos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.passo {
+  padding: 6px 8px;
+  font-size: .85rem;
+  background: var(--pergaminho);
+  border: 1px dashed var(--tinta-suave);
+}
+.passo b {
+  display: inline-block;
+  width: 20px; height: 20px;
+  margin-right: 4px;
+  text-align: center;
+  line-height: 18px;
+  color: var(--creme);
+  background: var(--couro);
+  border: 1px solid var(--ouro);
+  border-radius: 50%;
+  box-shadow: 0 1px 2px rgba(0,0,0,.5);
+}
+.passo strong { color: var(--couro); }
+
+/* ===== Lateral ===== */
+.lista { list-style: none; }
+.lista li {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  font-size: .9rem;
+  border-bottom: 1px dotted var(--tinta-suave);
+}
+.lista li:last-child { border-bottom: 0; }
+.lista li span { color: var(--tinta-suave); font-style: italic; }
+.aviso { font-size: .85rem; }
+.aviso + .aviso { margin-top: 6px; padding-top: 6px; border-top: 1px dotted var(--tinta-suave); }
+.aviso b { color: var(--couro); }
+.citacao {
+  font-style: italic;
+  font-size: .88rem;
+  text-align: center;
+  background: var(--pergaminho-escuro);
+}
+.citacao small { display: block; margin-top: 3px; font-style: normal; color: var(--tinta-suave); }
+
+/* ===== Rodapé ===== */
+.rodape {
+  color: var(--pergaminho);
+  background: linear-gradient(180deg, var(--madeira), var(--madeira-escura));
+  border-top: 3px double var(--ouro);
+  font-size: .84rem;
+}
+.rodape .colunas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 10px 14px;
+}
+.rodape h3 {
+  font-size: .9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ouro-claro);
+  border-bottom: 1px solid var(--ouro);
+  margin-bottom: 4px;
+}
+.rodape p { line-height: 1.5; }
+.rodape .copia {
+  text-align: center;
+  padding: 5px;
+  font-size: .75rem;
+  color: var(--pergaminho-escuro);
+  background: rgba(0,0,0,.3);
+  border-top: 1px solid rgba(196,154,60,.5);
+}
+
+/* ===== Telas pequenas ===== */
+@media (max-width: 760px) {
+  .conteudo { grid-template-columns: 1fr; }
+  .estante { grid-template-columns: repeat(2, 1fr); }
+  .passos, .rodape .colunas { grid-template-columns: 1fr; }
+  .cabecalho h1 { font-size: 1.9rem; }
+}

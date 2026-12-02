@@ -20,7 +20,8 @@ function crieCasoNaoTenha()
     static $dao;
     if( is_null($dao) )
     {
-        $dao = new LivroDAO();
+        // $dao = new LivroDAO();
+        $dao = LivroDAO::Get();
         Debug::writeHTML("Criei o negocio");
     }
     else {
