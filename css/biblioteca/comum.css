@@ -1,0 +1,138 @@
+/* ===== Paleta e base ===== */
+:root {
+  --fundo: #ecdfc4;
+  --pagina: #f7eedb;
+  --papel: #fffaf0;
+  --marrom: #4a2f21;
+  --marrom-escuro: #36211a;
+  --terracota: #a3442f;
+  --terracota-escura: #86351f;
+  --ouro: #c9a04a;
+  --ouro-claro: #ecd496;
+  --texto: #3a271c;
+  --texto-suave: #7a6252;
+  --linha: #eadcc0;
+  --sombra: 0 2px 10px rgba(74, 47, 33, .10);
+  --serifa: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--texto);
+  padding: 24px 14px;
+  background: radial-gradient(circle at 50% 0%, #f3e8cf, var(--fundo) 70%);
+  background-attachment: fixed;
+}
+
+.pagina {
+  max-width: 1080px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--pagina);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(54, 33, 26, .25);
+}
+ 
+/* ===== Cabeçalho ===== */
+.cabecalho {
+  text-align: center;
+  padding: 30px 20px 18px;
+  color: #f6ead0;
+  background: linear-gradient(180deg, #5a3a28, var(--marrom));
+}
+.cabecalho h1 {
+  font-family: var(--serifa);
+  font-size: 2.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  color: var(--ouro-claro);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, .35);
+}
+.cabecalho h1 span { color: #fbf1da; }
+.cabecalho p {
+  font-family: var(--serifa);
+  font-style: italic;
+  font-size: 1rem;
+  color: #dcc9a6;
+  margin-top: 6px;
+}
+.ornamento {
+  color: var(--ouro);
+  opacity: .8;
+  letter-spacing: 8px;
+  font-size: .75rem;
+  margin-bottom: 6px;
+}
+ 
+/* ===== Navegação ===== */
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 4px 16px 20px;
+  background: var(--marrom);
+  border-bottom: 3px solid var(--ouro);
+}
+.botao {
+  padding: 8px 22px;
+  font-size: .92rem;
+  font-weight: 600;
+  letter-spacing: .3px;
+  color: #ecdcbc;
+  background: rgba(255, 255, 255, .07);
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 999px;
+  transition: 0.2s;
+}
+.botao:hover {
+  color: var(--marrom-escuro);
+  background: var(--ouro);
+  border-color: var(--ouro);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .3);
+  transition: 0.2s;
+  cursor: pointer;
+}
+.botao:active {
+    scale: 95%;
+    transition: 0.2s;
+}
+
+/* ===== Layout ===== */
+.conteudo {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 24px;
+  padding: 28px;
+}
+.principal, .lateral { display: flex; flex-direction: column; gap: 24px; }
+
+.caixa {
+  background: var(--papel);
+  border: 1px solid var(--linha);
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+.caixa h2 {
+  font-family: var(--serifa);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--terracota-escura);
+  padding: 18px 22px 0;
+}
+.caixa h2::after {
+  content: "";
+  display: block;
+  width: 34px;
+  height: 3px;
+  margin-top: 7px;
+  background: var(--ouro);
+  border-radius: 2px;
+}
+.caixa .corpo { padding: 14px 22px 22px; }
