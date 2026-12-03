@@ -56,7 +56,14 @@ CREATE TABLE `livro_categoria` (
 -- Registros de `autor`
 --
 INSERT INTO `autor` (`idautor`, `nmautor`)
-  VALUES (NULL, 'Kamome Shirahama');
+  VALUES (NULL, 'Kamome Shirahama'),
+          (NULL, 'Saka Mikami'),
+          (NULL, 'Machado de Assis'),
+          (NULL, 'Aluísio Azevedo'),
+          (NULL, 'José de Alencar');
+          (NULL, 'George Orwell'),
+          (NULL, 'J. R. R. Tolkien'),
+          (NULL, 'James Clear'),
 
 
 -- Registros de `categoria`
@@ -64,13 +71,27 @@ INSERT INTO `autor` (`idautor`, `nmautor`)
 INSERT INTO `categoria` (`idcategoria`, `dscategoria`)
   VALUES (NULL, 'Fantasia'),
         (NULL, 'Infanto-juvenil'),
-        (NULL, 'Internacionais');
-
+        (NULL, 'Internacionais'),
+        (NULL, 'Romance'),
+        (NULL, 'Clássico'),
+        (NULL, 'Auto-ajuda'),
+        (NULL, 'Aventura');
 
 -- Registros de `livro`
 --
 INSERT INTO `livro` (`cdlivro`, `nmlivro`, `dtpublicacao`, `idautor`)
-  VALUES (NULL, 'Witch Hat Atelier Vol.1', '2017-01-23', 1);
+  VALUES (NULL, 'Witch Hat Atelier Vol.1', '2017-01-23', 1),
+  VALUES (NULL, 'The Fragrant Flower Blooms With Dignity', '2021-10-20', 2),
+  VALUES (NULL, 'Dom Casmurro', '1899-12-01', 3),
+  VALUES (NULL, 'Memórias Póstumas de Brás Cubas', '1881-01-01', 3),
+  VALUES (NULL, 'O Cortiço', '1890-01-01', 4),
+  VALUES (NULL, 'Iracema', '1865-09-26', 5),
+  VALUES (NULL, '1984', '1949-06-08', 6),
+  VALUES (NULL, 'A Revolução dos Bichos', '1945-08-17', 6),
+  VALUES (NULL, 'O Senhor dos Anéis: A Sociedade do Anel', '1954-07-29', 7),
+  VALUES (NULL, 'O Senhor dos Anéis: As Duas Torres', '1954-11-11', 7),
+  VALUES (NULL, 'O Senhor dos Anéis: O Retorno do Rei', '1955-10-20', 7),
+  VALUES (NULL, 'Hábitos Atômicos', '2018-10-16', 8);
 
 
 -- Registros de `livro_categoria`
@@ -78,7 +99,29 @@ INSERT INTO `livro` (`cdlivro`, `nmlivro`, `dtpublicacao`, `idautor`)
 INSERT INTO `livro_categoria` (`cdlivro`, `idcategoria`)
   VALUES (1, 1),
         (1, 2),
-        (1, 3);
+        (1, 3),
+        (3, 2),
+        (3, 3),
+        (4, 4),
+        (4, 5),
+        (5, 4),
+        (5, 5),
+        (6, 5),
+        (7, 5),
+        (8, 3),
+        (8, 8),
+        (9, 8),
+        (9, 3),
+        (10, 1),
+        (10, 3),
+        (10, 7),
+        (11, 1),
+        (11, 3),
+        (11, 7),
+        (12, 1),
+        (12, 3),
+        (12, 7),
+        (13, 6),
+        (13, 3);
 
 COMMIT;
-
