@@ -13,5 +13,8 @@ Esse é o meu projeto final para a disciplina de **Desenvolvimento Web** do **Cu
 ### Banco de dados
 Na raíz do projeto há o arquivo SQL que contém as instruções pra popular o banco de dados da biblioteca.
 Para recriar o banco de dados, crie um banco de dados chamado **biblioteca** e rode o SQL do arquivo.
+O banco de dados foi desenvolvido com o formato do MySQL.
 
-O site foi testado e desenvolvido usando MySQL, Xampp e Laragon.
+### Desenvolvimento
+O site foi testado e desenvolvido utilizando o Visual Studio Code, Xampp e Laragon.
+O PHP utilizado foi o PHP 8.3.37.
