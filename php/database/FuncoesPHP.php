@@ -32,6 +32,8 @@ function executarMetodo(string $metodo, AbstractDAO $dao)
     {
         case "listar":
             return $dao->listar();
+        case "consultar":
+            return $dao->pegarNome($_GET["parametro"]);
     }
 }
 

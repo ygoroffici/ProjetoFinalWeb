@@ -1,0 +1,25 @@
+table {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: var(--ouro);
+    padding: 5px;
+}
+
+th {
+    background-color: var(--linha);
+    text-align-last: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+td {
+    background-color: var(--papel);
+    text-align: center;
+    padding: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    /* padding-left: 50px;
+    padding-right: 50px; */
+}

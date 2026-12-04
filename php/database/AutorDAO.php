@@ -32,13 +32,19 @@ class AutorDAO extends AbstractDAO
     }
 
 
+    public function pegarNome($cdautor)
+    {
+        $sql = "SELECT nmautor FROM autor WHERE idautor = {$cdautor}";
+        return $this->pdo->query($sql)->fetch();
+    }
+    
     public function atualizar($idautor, $nmautor)
     {
         $sql = $this->pdo->prepare('UPDATE autor SET nmautor = ? WHERE idautor = ?');
 
         return $sql->execute([$nmautor, $idautor]);
     }
-
+    
 
     public function excluir($idautor)
     {

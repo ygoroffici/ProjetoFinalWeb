@@ -2,7 +2,7 @@
 const livrosdiv = document.getElementById("listagem-livros");
 const autoresdiv = document.getElementById("listagem-autores");
 
-const funcoesURL = "../php/database/FuncoesPHP.php";
+const funcoesURL = "./php/database/FuncoesPHP.php";
 
 async function listarLivros()
 {
